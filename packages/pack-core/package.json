@@ -33,7 +33,7 @@
     "@testing-library/jest-dom": "^6.0.0",
     "@testing-library/react": "^16.3.2",
     "@types/dompurify": "*",
-    "dompurify": "*",
+    "dompurify": "^3.4.9",
     "highlight.js": "*",
     "jsdom": "*",
     "react-markdown": "*",
