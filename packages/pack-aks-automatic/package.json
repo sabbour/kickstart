@@ -31,14 +31,14 @@
   },
   "dependencies": {
     "@aks-kickstart/harness": "*",
-    "@openai/agents": "^0.8.4",
+    "@openai/agents": "^0.8.5",
     "zod": "^4.1.12"
   },
   "devDependencies": {
-    "@fluentui/react-components": "*",
-    "@fluentui/react-icons": "*",
+    "@fluentui/react-components": "^9.74.4",
+    "@fluentui/react-icons": "^2.0.333",
     "typescript": "*",
-    "vitest": "*"
+    "vitest": "^4.1.10"
   },
   "peerDependencies": {
     "@fluentui/react-components": "^9.0.0",
